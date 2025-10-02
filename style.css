@@ -1,0 +1,142 @@
+/* Requirement 6, 7, 8: Background, Color, Align, Font */
+
+/* Pengaturan dasar untuk seluruh halaman */
+body {
+    font-family: 'Poppins', sans-serif; /* Font yang lebih modern */
+    background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%); /* Gradien latar belakang yang menarik */
+    color: #333; /* Warna teks dasar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box; /* Memastikan padding tidak menambah lebar elemen */
+}
+
+/* Import Google Font Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+
+/* Kotak putih utama yang membungkus semua konten */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px; /* Radius lebih besar untuk kesan modern */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Bayangan lebih jelas */
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+    transform: translateY(0); /* Untuk efek awal */
+    animation: fadeInScale 0.8s ease-out forwards;
+}
+
+/* Animasi saat container muncul */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.profile-picture {
+    width: 100px; 
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 7px solid #e0f2f7; 
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+}
+
+h1 {
+    margin: 10px 0 8px 0;
+    font-size: 32px; 
+    font-weight: 700; 
+    color: #333;
+}
+
+.container > header p {
+    margin: 0;
+    font-size: 18px; 
+    color: #555; 
+    font-weight: 400;
+}
+
+.social-links {
+    margin-top: 30px;
+    margin-bottom: 35px;
+    display: flex; 
+    justify-content: center;
+    gap: 20px; 
+}
+
+.social-links a {
+    color: #007bff; 
+    font-size: 36px;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #6a11cb; 
+    transform: scale(1.2) rotate(5deg); 
+}
+
+.content-section {
+    text-align: left;
+    margin-top: 25px;
+    padding: 0 10px; 
+}
+
+h2 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 600;
+    color: #444;
+    border-bottom: 3px solid #e0f2f7;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); 
+    border-radius: 10px;
+    overflow: hidden; 
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #e0e0e0; 
+    text-align: left;
+    font-size: 15px;
+}
+
+thead {
+    background-color: #007bff; 
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8faff; 
+}
+
+tbody tr:hover {
+    background-color: #eaf6ff;
+    transition: background-color 0.3s ease;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
